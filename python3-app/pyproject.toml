@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "hospital-app"
 version = "0.1.0"
 description = "Tornado hospital management app"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 dependencies = [
     "redis==4.4.4",
     "tornado==6.0.3",
@@ -17,7 +17,7 @@ py-modules = ["main"]
 
 [tool.ruff]
 line-length = 120
-target-version = "py39"
+target-version = "py311"
 exclude = ["static", "templates"]
 
 [tool.ruff.lint]
